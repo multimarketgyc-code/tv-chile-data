@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T22:55:46Z",
+  "checkedAt": "2026-12-08T21:24:38Z",
   "channels": {
     "cinetel": {
       "state": "ok",
@@ -66,10 +66,10 @@
       "detail": "HTTP 200"
     },
     "netflix": {
-      "state": "ok",
+      "state": "unknown",
       "url": "https://www.netflix.com/login",
       "fails": 0,
-      "detail": "HTTP 200"
+      "detail": "sin respuesta (other)"
     },
     "hbomax": {
       "state": "ok",
@@ -224,7 +224,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/live_stream?channel=UCECJDeK0MNapZbpaOzxrUPA&autoplay=1",
       "since": "2026-10-10",
-      "fails": 59
+      "fails": 60
     },
     "custom_1791597472305": {
       "state": "ok",
@@ -236,14 +236,14 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/k7TcDT3uxXw?autoplay=1",
       "since": "2026-10-12",
-      "fails": 57,
+      "fails": 58,
       "detail": "video no disponible"
     },
     "custom_1791682341359_0": {
       "state": "offline",
       "url": "https://www.youtube.com/embed/TBeng7YwG7U?autoplay=1",
       "since": "2026-11-12",
-      "fails": 26,
+      "fails": 27,
       "detail": "video no disponible"
     },
     "custom_1791737105395_0": {
@@ -297,7 +297,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/79cvAfSmWp0?autoplay=1",
       "since": "2026-10-12",
-      "fails": 57,
+      "fails": 58,
       "detail": "video no disponible"
     },
     "custom_1791753635642_0": {
@@ -314,7 +314,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/QlvCJ66V7gg?autoplay=1",
       "since": "2026-11-15",
-      "fails": 23,
+      "fails": 24,
       "detail": "video no disponible"
     }
   }
