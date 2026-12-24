@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T16:40:06Z",
+  "checkedAt": "2026-12-24T16:32:47Z",
   "channels": {
     "cinetel": {
       "state": "ok",
@@ -66,10 +66,10 @@
       "detail": "HTTP 200"
     },
     "netflix": {
-      "state": "unknown",
+      "state": "ok",
       "url": "https://www.netflix.com/login",
       "fails": 0,
-      "detail": "sin respuesta (other)"
+      "detail": "HTTP 200"
     },
     "hbomax": {
       "state": "ok",
@@ -105,7 +105,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/oy1dvCRd42s?autoplay=1",
       "since": "2026-12-14",
-      "fails": 10,
+      "fails": 11,
       "detail": "video no disponible"
     },
     "custom_1791503157299": {
@@ -225,7 +225,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/live_stream?channel=UCECJDeK0MNapZbpaOzxrUPA&autoplay=1",
       "since": "2026-10-10",
-      "fails": 75
+      "fails": 76
     },
     "custom_1791597472305": {
       "state": "ok",
@@ -237,33 +237,33 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/k7TcDT3uxXw?autoplay=1",
       "since": "2026-10-12",
-      "fails": 73,
+      "fails": 74,
       "detail": "video no disponible"
     },
     "custom_1791682341359_0": {
       "state": "offline",
       "url": "https://www.youtube.com/embed/TBeng7YwG7U?autoplay=1",
       "since": "2026-11-12",
-      "fails": 42,
+      "fails": 43,
       "detail": "video no disponible"
     },
     "custom_1791737105395_0": {
-      "state": "ok",
+      "state": "unknown",
       "url": "https://rudo.video/live/mega?unmute=1",
       "fails": 0,
-      "detail": "HTTP 200"
+      "detail": "sin respuesta (timeout)"
     },
     "custom_1791737592158_0": {
-      "state": "ok",
+      "state": "unknown",
       "url": "https://rudo.video/live/tvmas",
       "fails": 0,
-      "detail": "HTTP 200"
+      "detail": "sin respuesta (timeout)"
     },
     "custom_1791737751426_0": {
-      "state": "ok",
+      "state": "unknown",
       "url": "https://rudo.video/live/t13?volume=0&mute=1&autost%E2%80%A6vbmxpbmVhciZzej00MDB4NjAmbWkiLCJ0aW1lIjpbNjBdfX0=%27",
       "fails": 0,
-      "detail": "HTTP 200"
+      "detail": "sin respuesta (timeout)"
     },
     "custom_1791738329807_0": {
       "state": "ok",
@@ -298,7 +298,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/79cvAfSmWp0?autoplay=1",
       "since": "2026-10-12",
-      "fails": 73,
+      "fails": 74,
       "detail": "video no disponible"
     },
     "custom_1791753635642_0": {
@@ -315,7 +315,7 @@
       "state": "offline",
       "url": "https://www.youtube.com/embed/QlvCJ66V7gg?autoplay=1",
       "since": "2026-11-15",
-      "fails": 39,
+      "fails": 40,
       "detail": "video no disponible"
     }
   }
